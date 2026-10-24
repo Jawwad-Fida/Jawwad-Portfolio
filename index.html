@@ -3,9 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Jawwad (Fida) - Portfolio</title>
-    <meta content="Portfolio of Mohammed Jawwadul Islam (Fida) - IT Project Manager & Solution Architect with 4 years of experience in Digital IT solutions, Agile delivery, and system architecture." name="description" />
-    <meta content="Jawwad, Fida, IT Project Manager, Solution Architect, Robi Axiata, Portfolio, Software Engineer, Machine Learning" name="keywords" />
+    <title>Jawwad - Portfolio</title>
+    <meta
+      content="Portfolio of Mohammed Jawwadul Islam - IT Project Manager & Solution Architect with 4 years of experience in Digital IT solutions, Agile delivery, and system architecture."
+      name="description"
+    />
+    <meta
+      content="Jawwad, Fida, IT Project Manager, Solution Architect, Robi Axiata, Portfolio, Software Engineer, Machine Learning"
+      name="keywords"
+    />
 
     <!-- Favicons -->
     <link href="assets/img/jawwad-favicon.png" rel="icon" />
@@ -62,7 +68,8 @@
         font-size: 13px;
         font-weight: 500;
         transition: all 0.3s ease;
-        border: 1px solid color-mix(in srgb, var(--accent-color), transparent 80%);
+        border: 1px solid
+          color-mix(in srgb, var(--accent-color), transparent 80%);
       }
       .skill-tags .tag:hover {
         background: var(--accent-color);
@@ -75,7 +82,8 @@
       .about .img-fluid {
         border-radius: 12px;
         box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
-        border: 3px solid color-mix(in srgb, var(--accent-color), transparent 75%);
+        border: 3px solid
+          color-mix(in srgb, var(--accent-color), transparent 75%);
       }
 
       /* About section - role tagline */
@@ -96,7 +104,8 @@
         margin-bottom: 12px;
         background: var(--surface-color);
         border-radius: 10px;
-        border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+        border: 1px solid
+          color-mix(in srgb, var(--default-color), transparent 92%);
         transition: all 0.3s ease;
       }
 
@@ -163,7 +172,8 @@
         background: var(--surface-color);
         border-radius: 10px;
         transition: all 0.3s ease;
-        border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+        border: 1px solid
+          color-mix(in srgb, var(--default-color), transparent 92%);
       }
       .interest-item:hover {
         transform: translateX(5px);
@@ -187,7 +197,9 @@
         background: var(--surface-color);
         border-radius: 12px;
         border-left: 4px solid var(--accent-color);
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+        box-shadow:
+          0 4px 6px -1px rgba(0, 0, 0, 0.08),
+          0 2px 4px -1px rgba(0, 0, 0, 0.04);
         margin-bottom: 24px;
         transition: all 0.3s ease;
       }
@@ -261,13 +273,92 @@
         color: color-mix(in srgb, var(--default-color), transparent 20%);
       }
 
+      /* Certification list */
+      #certifications .cert-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      #certifications .cert-item {
+        display: flex;
+        gap: 16px;
+        padding: 22px;
+        background: var(--surface-color);
+        border-radius: 14px;
+        border: 1px solid
+          color-mix(in srgb, var(--default-color), transparent 90%);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+        transition: all 0.3s ease;
+      }
+      #certifications .cert-item:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+        border-color: color-mix(in srgb, var(--accent-color), transparent 60%);
+      }
+      #certifications .cert-icon {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        background: color-mix(in srgb, var(--accent-color), transparent 88%);
+        color: var(--accent-color);
+        font-size: 22px;
+      }
+      #certifications .cert-body {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      #certifications .cert-item h5 {
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.4;
+        margin: 0 0 6px;
+        color: var(--heading-color);
+      }
+      #certifications .cert-issuer {
+        font-size: 13px;
+        margin: 0 0 12px;
+        color: color-mix(in srgb, var(--default-color), transparent 25%);
+      }
+      #certifications .cert-link {
+        margin-top: auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 12px;
+        border-radius: 9999px;
+        font-size: 12px;
+        font-weight: 500;
+        background: color-mix(in srgb, var(--accent-color), transparent 90%);
+        color: var(--accent-color);
+        transition: all 0.3s ease;
+      }
+      #certifications .cert-link:hover {
+        background: var(--accent-color);
+        color: var(--contrast-color);
+      }
+      @media (max-width: 767px) {
+        #certifications .cert-list {
+          grid-template-columns: 1fr;
+        }
+        #certifications .cert-item {
+          padding: 16px;
+        }
+      }
+
       /* Contact section improvements */
       .contact .row {
         justify-content: center;
       }
       .contact .info-wrap {
         border-radius: 16px;
-        border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+        border: 1px solid
+          color-mix(in srgb, var(--default-color), transparent 92%);
       }
 
       /* Section divider for publications */
@@ -313,10 +404,14 @@
       .portfolio .portfolio-content {
         overflow: visible;
         border-radius: 12px;
-        border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+        border: 1px solid
+          color-mix(in srgb, var(--default-color), transparent 90%);
         box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
         background: var(--surface-color);
-        transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+        transition:
+          box-shadow 0.3s ease,
+          transform 0.3s ease,
+          border-color 0.3s ease;
       }
 
       .portfolio .portfolio-content:hover {
@@ -332,8 +427,9 @@
       }
 
       .portfolio .portfolio-content .snd-portfolio-img {
-        aspect-ratio: 3 / 2;
-        background: var(--background-color);
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        background: #fff;
       }
 
       /* Override original hover scale to be subtler */
@@ -372,6 +468,7 @@
         color: color-mix(in srgb, var(--default-color), transparent 25%);
         margin: 0;
         line-height: 1.5;
+        min-height: 3em;
       }
 
       /* Hover overlay - simplified (title now in caption) */
@@ -660,7 +757,7 @@
       >
         <!-- Uncomment the line below if you also wish to use an image logo -->
         <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">Mohammed Jawwadul Islam (Fida)</h1>
+        <h1 class="sitename">Mohammed Jawwadul Islam</h1>
       </a>
 
       <div class="social-links text-center">
@@ -705,26 +802,31 @@
             >
           </li>
           <li>
+            <a href="#skills"
+              ><i class="bi bi-tools navicon"></i> Skills</a
+            >
+          </li>
+          <li>
             <a href="#awards"
-              ><i class="bi bi-trophy navicon"></i> Awards & Achievements</a
+              ><i class="bi bi-trophy navicon"></i> Honors & Awards</a
             >
           </li>
           <li>
             <a href="#portfolio"
-              ><i class="bi bi-images navicon"></i> Portfolio (Projects)</a
+              ><i class="bi bi-images navicon"></i> Project Portfolio</a
             >
           </li>
           <li>
             <a href="#publications"
-              ><i class="bi bi-journal-text navicon"></i
+              ><i class="bi bi-journal-check navicon"></i
               ><span>Publications & Certifications</span></a
             >
           </li>
-          <li>
+          <!-- <li>
             <a href="#contact"
               ><i class="bi bi-envelope navicon"></i> Contact</a
             >
-          </li>
+          </li> -->
         </ul>
       </nav>
     </header>
@@ -748,7 +850,13 @@
         <div class="container section-title" data-aos="fade-up">
           <h2>Professional Summary</h2>
           <p>
-            IT Project Manager & Solution Architect with 4+ years leading cross-functional Agile teams in delivering Digital Transformation projects across the telecom ecosystem, specializing in scalable application architecture. Adept at translating complex business objectives into robust technical solutions, identifying user high-impact problems, and driving adoption through close collaboration with engineering, product, and business stakeholders.
+            IT Project Manager and Solution Architect with over 4 years of
+            experience leading cross-functional Agile teams to deliver digital
+            transformation projects. Skilled in designing scalable application
+            architectures, translating business objectives into technical
+            solutions, identifying high-impact user problems, and driving
+            digital adoption through collaboration with engineering, product,
+            and business stakeholders.
           </p>
         </div>
         <!-- End Section Title -->
@@ -760,7 +868,9 @@
             </div>
             <div class="col-lg-8 content">
               <h2>IT Project Manager &amp; Solution Architect</h2>
-              <p class="about-role-tagline">Building scalable digital solutions &amp; leading agile delivery</p>
+              <p class="about-role-tagline">
+                Architecting &amp; delivering scalable digital solutions
+              </p>
 
               <div class="row about-info-grid">
                 <div class="col-sm-6">
@@ -792,7 +902,9 @@
                     </div>
                     <div>
                       <span class="about-info-label">Email</span>
-                      <span class="about-info-value">jawwad.fida@gmail.com</span>
+                      <span class="about-info-value"
+                        >jawwad.fida@gmail.com</span
+                      >
                     </div>
                   </div>
                 </div>
@@ -803,7 +915,9 @@
                     </div>
                     <div>
                       <span class="about-info-label">Degree</span>
-                      <span class="about-info-value">Computer Science &amp; Engineering</span>
+                      <span class="about-info-value"
+                        >Computer Science &amp; Engineering</span
+                      >
                     </div>
                   </div>
                 </div>
@@ -816,15 +930,15 @@
             <div class="interests-grid mt-3">
               <div class="interest-item">
                 <i class="bi bi-kanban"></i>
-                <span>Project Management</span>
+                <span>Technical Project Management</span>
               </div>
               <div class="interest-item">
                 <i class="bi bi-diagram-3"></i>
-                <span>Solution Design</span>
+                <span>Solution Architecture</span>
               </div>
               <div class="interest-item">
-                <i class="bi bi-hdd-network"></i>
-                <span>System Architectures</span>
+                <i class="bi bi-graph-up-arrow"></i>
+                <span>Digital Transformation</span>
               </div>
               <div class="interest-item">
                 <i class="bi bi-bullseye"></i>
@@ -832,19 +946,19 @@
               </div>
               <div class="interest-item">
                 <i class="bi bi-arrow-repeat"></i>
-                <span>Agile Methodologies (Scrum)</span>
+                <span>Agile Delivery (Scrum)</span>
               </div>
               <div class="interest-item">
                 <i class="bi bi-robot"></i>
                 <span>Machine Learning Research</span>
               </div>
               <div class="interest-item">
-                <i class="bi bi-code-slash"></i>
-                <span>Software Development</span>
+                <i class="bi bi-box-seam"></i>
+                <span>Product Ownership</span>
               </div>
               <div class="interest-item">
-                <i class="bi bi-gear-wide-connected"></i>
-                <span>DevOps</span>
+                <i class="bi bi-cloud-arrow-up"></i>
+                <span>Cloud-Native Architecture & DevOps</span>
               </div>
             </div>
           </div>
@@ -920,68 +1034,93 @@
           <div class="row">
             <div class="col-lg-6">
               <div class="skill-category mb-4">
-                <h5 class="mb-3" style="font-weight: 600;"><i class="bi bi-terminal"></i> Programming & Scripting Languages</h5>
+                <h5 class="mb-3" style="font-weight: 600">
+                  <i class="bi bi-terminal"></i> Technical Proficiency
+                </h5>
                 <div class="skill-tags">
                   <span class="tag">Python</span>
-                  <span class="tag">PHP</span>
-                  <span class="tag">Java</span>
-                  <span class="tag">C</span>
                   <span class="tag">JavaScript</span>
-                  <span class="tag">SQL</span>
-                </div>
-              </div>
-
-              <div class="skill-category mb-4">
-                <h5 class="mb-3" style="font-weight: 600;"><i class="bi bi-cpu"></i> Machine Learning & Data Science</h5>
-                <div class="skill-tags">
-                  <span class="tag">PyTorch</span>
-                  <span class="tag">TensorFlow</span>
-                  <span class="tag">Scikit-learn</span>
-                  <span class="tag">NumPy</span>
-                  <span class="tag">Pandas</span>
-                  <span class="tag">Matplotlib</span>
-                  <span class="tag">NLTK</span>
-                  <span class="tag">Computer Vision</span>
-                  <span class="tag">NLP</span>
-                </div>
-              </div>
-
-              <div class="skill-category mb-4">
-                <h5 class="mb-3" style="font-weight: 600;"><i class="bi bi-layers"></i> Frameworks & Libraries</h5>
-                <div class="skill-tags">
+                  <span class="tag">PHP</span>
                   <span class="tag">Django</span>
-                  <span class="tag">Django Rest Framework</span>
-                  <span class="tag">MVC Framework</span>
-                  <span class="tag">ORM Framework</span>
+                  <span class="tag">SQL</span>
+                  <span class="tag">Linux</span>
+                  <span class="tag">Git</span>
+                  <span class="tag">Containerization (Docker & Kubernetes)</span>
                 </div>
               </div>
             </div>
-
             <div class="col-lg-6">
               <div class="skill-category mb-4">
-                <h5 class="mb-3" style="font-weight: 600;"><i class="bi bi-hdd-rack"></i> DevOps & Database</h5>
+                <h5 class="mb-3" style="font-weight: 600">
+                  <i class="bi bi-hdd-rack"></i> Project & Delivery Management
+                </h5>
                 <div class="skill-tags">
-                  <span class="tag">Linux</span>
-                  <span class="tag">Bash Scripting</span>
-                  <span class="tag">Docker</span>
-                  <span class="tag">Kubernetes</span>
-                  <span class="tag">Git</span>
-                  <span class="tag">GitHub</span>
-                  <span class="tag">MySQL</span>
-                  <span class="tag">PostgreSQL</span>
-                  <span class="tag">SQLite</span>
+                  <span class="tag">Technical Project Management</span>
+                  <span class="tag">Agile/Scrum</span>
+                  <span class="tag">Cross-functional Leadership</span>
+                  <span class="tag">Sprint Planning</span>
+                  <span class="tag">Risk Management</span>
+                  <span class="tag">Stakeholder Management</span>
+                  <span class="tag">SDLC Governance</span>
+                  <span class="tag">CAPEX/OPEX Planning</span>
+                  <span class="tag">Jira</span>
                 </div>
               </div>
-
+            </div>
+            <div class="col-lg-6">
               <div class="skill-category mb-4">
-                <h5 class="mb-3" style="font-weight: 600;"><i class="bi bi-clipboard-data"></i> Project Management & Other Skills</h5>
+                <h5 class="mb-3" style="font-weight: 600">
+                  <i class="bi bi-cpu"></i> Solution Design & Architecture
+                </h5>
                 <div class="skill-tags">
-                  <span class="tag">Project Management</span>
-                  <span class="tag">Stakeholder Management</span>
+                  <span class="tag">Application Solutioning</span>
                   <span class="tag">System Design</span>
-                  <span class="tag">Technical Solution Design</span>
-                  <span class="tag">Agile (Scrum)</span>
-                  <span class="tag">Risk Management</span>
+                  <span class="tag">System Integration</span>
+                  <span class="tag">Microservices</span>
+                  <span class="tag">API Design</span>
+                  <span class="tag">Enterprise Architecture</span>
+                  <span class="tag">Solution Documentation</span>
+                  <span class="tag">Cloud-Native Architecture</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="skill-category mb-4">
+                <h5 class="mb-3" style="font-weight: 600">
+                  <i class="bi bi-robot"></i> AI / ML Research
+                </h5>
+                <div class="skill-tags">
+                  <span class="tag">Machine Learning</span>
+                  <span class="tag">Deep Learning (TensorFlow, PyTorch)</span>
+                  <span class="tag">Natural Language Processing</span>
+                  <span class="tag">Statistical Analysis (NumPy, Pandas, Matplotlib)</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="skill-category mb-4">
+                <h5 class="mb-3" style="font-weight: 600">
+                  <i class="bi bi-layers"></i> Product & Business Analysis
+                </h5>
+                <div class="skill-tags">
+                  <span class="tag">IT Product Ownership</span>
+                  <span class="tag">Business Analysis</span>
+                  <span class="tag">Requirements Prioritization</span>
+                  <span class="tag">Functional/Technical Specifications</span>
+                  <span class="tag">Roadmap Planning & Execution</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="skill-category mb-4">
+                <h5 class="mb-3" style="font-weight: 600">
+                  <i class="bi bi-globe2"></i> Domain / Industry Expertise
+                </h5>
+                <div class="skill-tags">
+                  <span class="tag">Telecom Systems (OSS/BSS)</span>
+                  <span class="tag">Digital Platforms (OTT, FWA)</span>
+                  <span class="tag">Sales & Distribution (S&D) Systems</span>
+                  <span class="tag">Customer Experience (CX) Platforms</span>
                 </div>
               </div>
             </div>
@@ -1005,7 +1144,7 @@
               <h3 class="resume-title">Professional Experience</h3>
               <div class="resume-item">
                 <h4>
-                  IT Project Manager and Solution Architect (CX Digital Solutions & Platforms)
+                  IT Project Manager and Solution Architect
                 </h4>
                 <h5>December 2022 - Present</h5>
                 <p>
@@ -1022,27 +1161,27 @@
                 </p>
                 <ul>
                   <li>
-                    Project Leadership: Orchestrated end-to-end sprint planning, technical architecture design, and delivery of Digital IT transformation projects across Digital, Sales & Distribution, and Customer Experience domains.
+                    <i>Project Delivery:</i> Orchestrated end-to-end sprint planning, technical architecture design, and delivery of IT transformation projects in Digital, Sales & Distribution, and Customer Experience domains.
                   </li>
                   <li>
-                    Strategic Solutioning & Platform Planning: Designed end-to-end solution approaches, integration points, and system blueprints, defining platform strategies and capacity planning aligned with technical roadmaps & business growth objectives.
+                    <i>Strategic Solutioning & Platform Planning:</i> Designed solution approaches, integration points, and system blueprints. Defined platform strategies and capacity plans aligned with product roadmaps & business growth objectives.
                   </li>
                   <li>
-                    Product Ownership: Translated stakeholder needs into clear problem statements, functional/technical specifications, and prioritized use cases in collaboration with engineering and business teams.
+                    <i>Product Ownership:</i> Converted stakeholder needs into clear functional & technical specifications. Prioritized use cases in collaboration with Sales, Marketing, Customer Experience & other business units.
                   </li>
                   <li>
-                    Stakeholder Alignment: Bridged leadership and business teams by translating strategic objectives into clear, actionable project roadmaps, improving cross-functional alignment and delivery clarity.
+                    <i>Stakeholder Alignment:</i> Bridged leadership and business teams by translating strategic objectives into actionable project roadmaps, enhancing cross-functional alignment and delivery clarity.
                   </li>
                   <li>
-                    Delivery Governance: Governed project performance across scope, schedule, and resources, proactively resolving risks, hence achieving a 15% reduction in scope creep and 10% faster implementation timelines.
+                    <i>Delivery Governance:</i> Governed project performance across scope and schedule, proactively resolving risks, while achieving a 15% reduction in scope creep and 10% faster implementation timelines.
                   </li>
                 </ul>
               </div>
               <!-- Edn Resume Item -->
 
               <div class="resume-item">
-                <h4>Adjunct Lecturer (Industry Expert)</h4>
-                <h5>July 2025 - February 2026</h5>
+                <h4>Adjunct Lecturer</h4>
+                <h5>July 2025 - October 2026</h5>
                 <p>
                   <em
                     ><a
@@ -1055,23 +1194,15 @@
                 </p>
                 <p>
                   <em
-                    >Part-time Faculty for System Analysis and Design Course
-                    (Approved by Robi Axiata for Industry-based
-                    collaboration)</em
+                    >Department of Computer Science and Engineering (CSE)</em
                   >
                 </p>
                 <ul>
                   <li>
-                    Mentor undergraduate students in software development
-                    lifecycle (SDLC), requirement analysis, system modeling, and
-                    system design, integrating real-world project management and
-                    architecture insights into academic learning.
+                    Taught and mentored over 50 undergraduate students in SDLC, requirements analysis, system modeling, and design for the System Analysis & Design course.
                   </li>
                   <li>
-                    Collaborate with the academic department to align course
-                    content and assessments with current industry practices,
-                    ensuring students gain practical, career-relevant technical
-                    and analytical skills.
+                    Worked with the academic department to incorporate real-world project management and solution architecture into course content, aligning with current industry practices.
                   </li>
                 </ul>
               </div>
@@ -1083,7 +1214,7 @@
               <div class="resume-item">
                 <!-- <h4>Master of Fine Arts &amp; Graphic Design</h4> -->
                 <h4>
-                  Bachelor of Science - Computer Science and Engineering (CSE)
+                  Bachelor of Science in Computer Science and Engineering (CSE)
                 </h4>
                 <h5>2018 - 2022</h5>
                 <p>
@@ -1103,7 +1234,7 @@
                   </li>
                   <li>
                     <span
-                      ><strong>Scholarship distinction:</strong> Magna Cum
+                      ><strong>Distinction:</strong> Magna Cum
                       Laude</span
                     >
                   </li>
@@ -1113,8 +1244,8 @@
 
               <div class="resume-item">
                 <!-- <h4>Master of Fine Arts &amp; Graphic Design</h4> -->
-                <h4>Edexcel International Advanced Level (A-level)</h4>
-                <h5>2017</h5>
+                <h4>Edexcel IGCSE (O Level) & International Advanced Level (A Level)</h4>
+                <h5>2015 - 2017</h5>
                 <p>
                   <em
                     ><a
@@ -1128,22 +1259,6 @@
                 <!-- <p>Qui deserunt veniam. Et sed aliquam labore tempore sed quisquam iusto autem sit. Ea vero voluptatum qui ut dignissimos deleniti nerada porti sand markend</p> -->
               </div>
 
-              <div class="resume-item">
-                <!-- <h4>Master of Fine Arts &amp; Graphic Design</h4> -->
-                <h4>Edexcel IGCSE O-level</h4>
-                <h5>2015</h5>
-                <p>
-                  <em
-                    ><a
-                      href="https://academiaschool.edu.bd/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Academia School Dhaka</a
-                    >, Dhaka, Bangladesh</em
-                  >
-                </p>
-                <!-- <p>Qui deserunt veniam. Et sed aliquam labore tempore sed quisquam iusto autem sit. Ea vero voluptatum qui ut dignissimos deleniti nerada porti sand markend</p> -->
-              </div>
             </div>
 
             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
@@ -1164,8 +1279,7 @@
                 <ul>
                   <li>
                     Lead the society and the executive committee in carrying out
-                    their duties effectively through decision-making along with
-                    the President.
+                    their duties effectively, driving strategic decisions and event execution for the society.
                   </li>
                   <li>
                     Spearheaded cross-functional teams in organizing major
@@ -1192,7 +1306,6 @@
               <!-- Edn Resume Item -->
             </div>
           </div>
-
         </div>
       </section>
       <!-- /Resume Section -->
@@ -1201,20 +1314,35 @@
       <section id="awards" class="awards section light-background">
         <!-- Section Title -->
         <div class="container section-title" data-aos="fade-up">
-          <h2>Awards & Achievements</h2>
+          <h2>Honors & Awards</h2>
         </div>
         <!-- End Section Title -->
 
         <div class="container">
           <div class="awards-grid">
             <!-- Professional Awards -->
+
+            <div class="award-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="award-icon">
+                <i class="bi bi-award-fill"></i>
+              </div>
+              <div class="award-content">
+                <h5>Robi "Ace of the Moment" (Obsession for Customers) Q4'26 Award</h5>
+                <p class="award-period">
+                  Recognized as a top contributor to Robi’s Q4'26 Revenue Drive for delivering the SuperQR and Uberization projects.
+                </p>
+              </div>
+            </div>
+
             <div class="award-card" data-aos="fade-up" data-aos-delay="100">
               <div class="award-icon">
                 <i class="bi bi-trophy-fill"></i>
               </div>
               <div class="award-content">
-                <h5>Robi Axiata IT <strong>"Outstanding Contributor"</strong></h5>
-                <p class="award-period">H2'2025 Award</p>
+                <h5>
+                  Robi IT <strong>"Outstanding Contributor"</strong> H2'2025 Award
+                </h5>
+                <p class="award-period">Recognized for my work on the Unified Sales & Distribution Systems revamp project</p>
               </div>
             </div>
 
@@ -1223,18 +1351,8 @@
                 <i class="bi bi-star-fill"></i>
               </div>
               <div class="award-content">
-                <h5>Robi Axiata IT <strong>"Rising Star"</strong> Awards</h5>
-                <p class="award-period">H1'23, H1'24, Q4'24</p>
-              </div>
-            </div>
-
-            <div class="award-card" data-aos="fade-up" data-aos-delay="200">
-              <div class="award-icon">
-                <i class="bi bi-award-fill"></i>
-              </div>
-              <div class="award-content">
-                <h5>Robi Axiata Employee PMS Rating 2024</h5>
-                <p class="award-period">Core Value: <strong>Role Model (Highest)</strong></p>
+                <h5>Robi IT <strong>"Rising Star"</strong> Awards</h5>
+                <p class="award-period">Awarded 3x in H1'23, H1'24, Q4'24 for delivering multiple projects, including the Customer Feedback Management (CFM) solution. </p>
               </div>
             </div>
 
@@ -1243,8 +1361,8 @@
                 <i class="bi bi-shield-fill-check"></i>
               </div>
               <div class="award-content">
-                <h5>RobiWiFi Fixed Wireless Access (FWA)</h5>
-                <p class="award-period">Project Delivery Award</p>
+                <h5>RobiWiFi Fixed Wireless Access (FWA) Project Award</h5>
+                <p class="award-period">Awarded for the RobiWiFi Project, where I led the project delivery & solution architecture for the digital platform</p>
               </div>
             </div>
 
@@ -1253,8 +1371,8 @@
                 <i class="bi bi-shield-fill-check"></i>
               </div>
               <div class="award-content">
-                <h5>Customer Experience Transformation Product On Delivery</h5>
-                <p class="award-period">Project Award</p>
+                <h5>Customer Experience Transformation Product On Delivery Project Award</h5>
+                <p class="award-period">Awarded for the Robi & Cirkle (formerly Airtel BD) Corporate Websites revamp project. </p>
               </div>
             </div>
 
@@ -1263,8 +1381,20 @@
                 <i class="bi bi-shield-fill-check"></i>
               </div>
               <div class="award-content">
-                <h5>Data Convergence Migration</h5>
-                <p class="award-period">Project Award</p>
+                <h5>Data Convergence Migration Project Award</h5>
+                <p class="award-period">Awarded ensuring seamless integration and minimal disruption to business operations during the migration process.</p>
+              </div>
+            </div>
+
+            <div class="award-card" data-aos="fade-up" data-aos-delay="500">
+              <div class="award-icon academic">
+                <i class="bi bi-mortarboard-fill"></i>
+              </div>
+              <div class="award-content">
+                <h5><strong>Academic Excellence Scholarships</strong></h5>
+                <p class="award-period">
+                  Merit-based tuition waivers awarded on academic trimester results. 
+                </p>
               </div>
             </div>
 
@@ -1274,7 +1404,9 @@
                 <i class="bi bi-trophy-fill"></i>
               </div>
               <div class="award-content">
-                <h5><strong>Champion</strong> of the UIU CSE Dept. Project Show</h5>
+                <h5>
+                  <strong>Champion</strong> of the UIU CSE Dept. Project Show
+                </h5>
                 <p class="award-period">Software Engineering || Summer'22</p>
               </div>
             </div>
@@ -1284,32 +1416,37 @@
                 <i class="bi bi-trophy-fill"></i>
               </div>
               <div class="award-content">
-                <h5><strong>Champion</strong> of the UIU CSE Dept. Project Show</h5>
-                <p class="award-period">System Analysis and Design || Fall'21</p>
+                <h5>
+                  <strong>Champion</strong> of the UIU CSE Dept. Project Show
+                </h5>
+                <p class="award-period">
+                  System Analysis and Design || Fall'21
+                </p>
               </div>
             </div>
 
-            <div class="award-card" data-aos="fade-up" data-aos-delay="500">
-              <div class="award-icon academic">
-                <i class="bi bi-mortarboard-fill"></i>
-              </div>
-              <div class="award-content">
-                <h5><strong>Academic Scholarships</strong></h5>
-                <p class="award-period">Based on Trimester Results || Total 10 scholarships</p>
-              </div>
-            </div>
           </div>
 
           <!-- Achievement Gallery Links -->
-          <div class="awards-gallery-links" data-aos="fade-up" data-aos-delay="550">
-            <a href="portfolio/work-achievements.html" class="awards-gallery-link">
+          <div
+            class="awards-gallery-links"
+            data-aos="fade-up"
+            data-aos-delay="550"
+          >
+            <a
+              href="portfolio/work-achievements.html"
+              class="awards-gallery-link"
+            >
               <i class="bi bi-briefcase-fill"></i>
-              Professional Achievements
+              Professional Awards
               <i class="bi bi-arrow-right"></i>
             </a>
-            <a href="portfolio/academic-achievements.html" class="awards-gallery-link academic">
+            <a
+              href="portfolio/academic-achievements.html"
+              class="awards-gallery-link academic"
+            >
               <i class="bi bi-mortarboard-fill"></i>
-              Academic Achievements
+              Academic Awards
               <i class="bi bi-arrow-right"></i>
             </a>
           </div>
@@ -1321,8 +1458,10 @@
       <section id="portfolio" class="portfolio section">
         <!-- Section Title -->
         <div class="container section-title" data-aos="fade-up">
-          <h2>Portfolio (Projects)</h2>
-          <p>Notable IT Projects (Professional Experience) & Academic Projects</p>
+          <h2>Project Portfolio</h2>
+          <p>
+            Digital Transformation Projects & Academic Projects
+          </p>
         </div>
         <!-- End Section Title -->
 
@@ -1330,7 +1469,7 @@
           <div
             class="isotope-layout"
             data-default-filter="*"
-            data-layout="masonry"
+            data-layout="fitRows"
             data-sort="original-order"
           >
             <ul
@@ -1351,47 +1490,169 @@
               data-aos="fade-up"
               data-aos-delay="200"
             >
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/robi-icon.jpg" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/robi-icon.jpg"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/robi-icon.jpg" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/robi-cw.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/robi-icon.jpg"
+                        data-gallery="portfolio-gallery-app"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/robi-cw.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
                     <span class="portfolio-category">Digital</span>
-                    <h4>Robi &amp; Airtel BD Corporate Websites</h4>
-                    <p>Robi &amp; Airtel BD Corporate Websites Revamp Project</p>
+                    <h4>Robi &amp; Cirkle Corporate Websites</h4>
+                    <p>
+                      Robi &amp; Cirkle (formerly Airtel BD) Corporate Websites Revamp Project
+                    </p>
                   </div>
                 </div>
               </div>
 
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/snd.jpg" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/snd.jpg"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/snd.jpg" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/unified-snd.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/snd.jpg"
+                        data-gallery="portfolio-gallery-product"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/unified-snd.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
-                    <span class="portfolio-category">Sales &amp; Distribution</span>
+                    <span class="portfolio-category"
+                      >Sales &amp; Distribution</span
+                    >
                     <h4>Unified Sales &amp; Distribution</h4>
                     <p>Unified S&amp;D Systems Revamp Project</p>
                   </div>
                 </div>
               </div>
 
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/Binge-logo.png" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/uber-logo.webp"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/Binge-logo.png" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/binge-web.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/uber-logo.webp"
+                        data-gallery="portfolio-gallery-product"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/uber-snd.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
+                    </div>
+                  </div>
+                  <div class="portfolio-caption">
+                    <span class="portfolio-category"
+                      >Sales &amp; Distribution</span
+                    >
+                    <h4>Sales-Driven Uberization Platform</h4>
+                    <p>Digital order-orchestration and fulfillment platform</p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product"
+              >
+                <div class="portfolio-content h-100">
+                  <div class="portfolio-img-wrap">
+                    <img
+                      src="assets/img/portfolio/qr-icon.png"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
+                    <div class="portfolio-info">
+                      <a
+                        href="assets/img/portfolio/qr-icon.png"
+                        data-gallery="portfolio-gallery-product"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/superqr-snd.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
+                    </div>
+                  </div>
+                  <div class="portfolio-caption">
+                    <span class="portfolio-category"
+                      >Sales &amp; Distribution</span
+                    >
+                    <h4>SuperQR</h4>
+                    <p>QR-based digital recharge journey</p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding"
+              >
+                <div class="portfolio-content h-100">
+                  <div class="portfolio-img-wrap">
+                    <img
+                      src="assets/img/portfolio/Binge-logo.png"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
+                    <div class="portfolio-info">
+                      <a
+                        href="assets/img/portfolio/Binge-logo.png"
+                        data-gallery="portfolio-gallery-branding"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/binge-web.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
@@ -1402,13 +1663,29 @@
                 </div>
               </div>
 
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/healthstack-icon.png" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/healthstack-icon.png"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/Healthstack-logo.png" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/healthstack.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/Healthstack-logo.png"
+                        data-gallery="portfolio-gallery-book"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/healthstack.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
@@ -1419,13 +1696,29 @@
                 </div>
               </div>
 
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/axentec-logo.jpg" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/axentec-logo.jpg"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/axentec-logo.jpg" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/axentec-cw.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/axentec-logo.jpg"
+                        data-gallery="portfolio-gallery-app"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/axentec-cw.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
@@ -1436,13 +1729,29 @@
                 </div>
               </div>
 
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/CFM-logo.png" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/CFM-logo.png"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/CFM-logo.png" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/cfm-web.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/CFM-logo.png"
+                        data-gallery="portfolio-gallery-branding"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/cfm-web.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
@@ -1453,13 +1762,29 @@
                 </div>
               </div>
 
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/radon-logo.png" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/radon-logo.png"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/radon-logo2.png" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/radon.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/radon-logo2.png"
+                        data-gallery="portfolio-gallery-book"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/radon.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
@@ -1470,13 +1795,29 @@
                 </div>
               </div>
 
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div
+                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app"
+              >
                 <div class="portfolio-content h-100">
                   <div class="portfolio-img-wrap">
-                    <img src="assets/img/portfolio/robiwifi-logo.jpg" class="img-fluid snd-portfolio-img" alt="" />
+                    <img
+                      src="assets/img/portfolio/robiwifi-logo.jpg"
+                      class="img-fluid snd-portfolio-img"
+                      alt=""
+                    />
                     <div class="portfolio-info">
-                      <a href="assets/img/portfolio/robiwifi-logo.jpg" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                      <a href="portfolio/robiwifi-web.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                      <a
+                        href="assets/img/portfolio/robiwifi-logo.jpg"
+                        data-gallery="portfolio-gallery-app"
+                        class="glightbox preview-link"
+                        ><i class="bi bi-zoom-in"></i
+                      ></a>
+                      <a
+                        href="portfolio/robiwifi-web.html"
+                        title="More Details"
+                        class="details-link"
+                        ><i class="bi bi-link-45deg"></i
+                      ></a>
                     </div>
                   </div>
                   <div class="portfolio-caption">
@@ -1502,9 +1843,11 @@
 
           <div class="publication-card" data-aos="fade-up" data-aos-delay="100">
             <h5>
-              <strong>Irregular Sleep Pattern Identification and Analysis from Social
-              Media Dataset using Hybrid Deep Learning based Attention
-              Mechanism.</strong>
+              <strong
+                >Irregular Sleep Pattern Identification and Analysis from Social
+                Media Dataset using Hybrid Deep Learning based Attention
+                Mechanism.</strong
+              >
             </h5>
             <p class="pub-authors">
               <strong>Authors:</strong> <strong>M.J. Islam</strong>, M.F.A.
@@ -1512,13 +1855,20 @@
               Mukta.
             </p>
             <p class="pub-venue">
-              Data and Information Management Journal (Elsevier), 2025
+              Data and Information Management Journal (Elsevier, Q1; IF 8.3), 2025
             </p>
             <div class="pub-links">
-              <a href="https://www.sciencedirect.com/science/article/pii/S2543925125000129" target="_blank">
-                <i class="bi bi-journal-text"></i> DOI: 10.1016/j.dim.2025.100104
+              <a
+                href="https://www.sciencedirect.com/science/article/pii/S2543925125000129"
+                target="_blank"
+              >
+                <i class="bi bi-journal-text"></i> DOI:
+                10.1016/j.dim.2025.100104
               </a>
-              <a href="https://github.com/Jawwad-Fida/Predicting-Irregular-Sleeping-Patterns-From-Tweets" target="_blank">
+              <a
+                href="https://github.com/Jawwad-Fida/Predicting-Irregular-Sleeping-Patterns-From-Tweets"
+                target="_blank"
+              >
                 <i class="bi bi-github"></i> GitHub
               </a>
             </div>
@@ -1526,9 +1876,11 @@
 
           <div class="publication-card" data-aos="fade-up" data-aos-delay="200">
             <h5>
-              <strong>Watch, Listen, Understand, Mislead: Tri-modal Adversarial
-              Attacks on Short Videos for Content Appropriateness
-              Evaluation.</strong>
+              <strong
+                >Watch, Listen, Understand, Mislead: Tri-modal Adversarial
+                Attacks on Short Videos for Content Appropriateness
+                Evaluation.</strong
+              >
             </h5>
             <p class="pub-authors">
               <strong>Authors:</strong> S. H. Mustakim, S M Jishanul Islam, U.
@@ -1536,15 +1888,19 @@
               Reeti, S. T. A. Dhrubo, and S. Shatabda
             </p>
             <p class="pub-venue">
-              Long-paper (proceedings) track in
-              <strong>SVU Workshop at the IEEE/CVF International Conference on
-              Computer Vision (ICCV)</strong>, 2025
+Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV) Workshops, 2025, [ICORE: A* workshop]
             </p>
             <div class="pub-links">
-              <a href="https://openaccess.thecvf.com/content/ICCV2025W/SVU/html/Mustakim_Watch_Listen_Understand_Mislead_Tri-modal_Adversarial_Attacks_on_Short_Videos_ICCVW_2025_paper.html" target="_blank">
+              <a
+                href="https://openaccess.thecvf.com/content/ICCV2025W/SVU/html/Mustakim_Watch_Listen_Understand_Mislead_Tri-modal_Adversarial_Attacks_on_Short_Videos_ICCVW_2025_paper.html"
+                target="_blank"
+              >
                 <i class="bi bi-file-earmark-text"></i> CVF ICCV Workshops 2025
               </a>
-              <a href="https://github.com/Jawwad-Fida/ChimeraBreak" target="_blank">
+              <a
+                href="https://github.com/Jawwad-Fida/ChimeraBreak"
+                target="_blank"
+              >
                 <i class="bi bi-github"></i> GitHub
               </a>
             </div>
@@ -1552,87 +1908,58 @@
 
           <hr class="section-divider" />
 
-          <div class="container section-title" data-aos="fade-up" style="padding-bottom: 20px;">
-            <h2 style="margin-bottom: 10px;">Certifications</h2>
+          <div
+            class="container section-title"
+            data-aos="fade-up"
+            style="padding-bottom: 20px"
+          >
+            <h2 style="margin-bottom: 10px">Certifications</h2>
           </div>
 
           <div id="certifications">
-            <div class="cert-grid">
-              <div class="cert-card">
-                <h5>Machine Learning</h5>
-                <p>
-                  <em>Stanford Online (Provided by Stanford University)</em>
-                </p>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
+                <div class="cert-body">
+                  <h5>Machine Learning</h5>
+                  <p class="cert-issuer">Stanford Online &middot; Stanford University</p>
+                  <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/YGZ8AWHHVXRE" target="_blank" rel="noopener noreferrer">
+                    View certificate <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
               </div>
 
-              <div class="cert-card">
-                <h5>Neural Networks and Deep Learning</h5>
-                <p>
-                  <em
-                    ><a
-                      href="https://www.coursera.org/account/accomplishments/certificate/6BFZNQQE4S3L"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Coursera -
-                    </a>
-                    DeepLearning.AI</em
-                  >
-                </p>
+              <div class="cert-item">
+                <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
+                <div class="cert-body">
+                  <h5>Neural Networks and Deep Learning</h5>
+                  <p class="cert-issuer">Coursera &middot; DeepLearning.AI</p>
+                  <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/6BFZNQQE4S3L" target="_blank" rel="noopener noreferrer">
+                    View certificate <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
               </div>
 
-              <div class="cert-card">
-                <h5>
-                  Improving Deep Neural Networks: Hyperparameter Tuning,
-                  Regularization and Optimization
-                </h5>
-                <p>
-                  <em
-                    ><a
-                      href="https://www.coursera.org/account/accomplishments/certificate/JJCMD7NFHLE3"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Coursera -
-                    </a>
-                    DeepLearning.AI</em
-                  >
-                </p>
-              </div>
-            </div>
-
-            <div class="cert-grid" style="margin-top: 20px;">
-              <div class="cert-card">
-                <h5>
-                  Supervised Machine Learning: Regression and Classification
-                </h5>
-                <p>
-                  <em
-                    ><a
-                      href="https://coursera.org/share/ee3bb68b567387e99a72afdfb6bc7846"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Coursera -
-                    </a>
-                    DeepLearning.AI</em
-                  >
-                </p>
+              <div class="cert-item">
+                <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
+                <div class="cert-body">
+                  <h5>Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization</h5>
+                  <p class="cert-issuer">Coursera &middot; DeepLearning.AI</p>
+                  <a class="cert-link" href="https://www.coursera.org/account/accomplishments/certificate/JJCMD7NFHLE3" target="_blank" rel="noopener noreferrer">
+                    View certificate <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
               </div>
 
-              <div class="cert-card">
-                <h5>
-                  Red Hat OpenShift Administration: Managing Containers and
-                  Kubernetes
-                </h5>
-                <p>
-                  <em
-                    ><a
-                      href="https://www.credly.com/badges/9b1c6a40-8813-47e1-b436-34d4773189a1/linked_in_profile"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Credly -
-                    </a>
-                    Red Hat</em
-                  >
-                </p>
+              <div class="cert-item">
+                <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
+                <div class="cert-body">
+                  <h5>Supervised Machine Learning: Regression and Classification</h5>
+                  <p class="cert-issuer">Coursera &middot; DeepLearning.AI</p>
+                  <a class="cert-link" href="https://coursera.org/share/ee3bb68b567387e99a72afdfb6bc7846" target="_blank" rel="noopener noreferrer">
+                    View certificate <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -1641,18 +1968,13 @@
       <!-- End Publications Section -->
 
       <!-- Contact Section -->
-      <section id="contact" class="contact section">
-        <!-- Section Title -->
+
+      <!-- <section id="contact" class="contact section">
         <div class="container section-title" data-aos="fade-up">
           <h2>Contact</h2>
-          <!-- <p>
-            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
-            consectetur velit
-          </p> -->
-        </div>
-        <!-- End Section Title -->
+        </div> -->
 
-        <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <!-- <div class="container" data-aos="fade-up" data-aos-delay="100">
           <div class="row gy-4 justify-content-center">
             <div class="col-lg-8">
               <div class="info-wrap">
@@ -1703,16 +2025,31 @@
             </div>
           </div>
         </div>
-      </section>
+      </section> -->
       <!-- /Contact Section -->
     </main>
 
     <footer id="footer" class="footer position-relative light-background">
       <div class="container">
         <div class="social-links text-center mb-3">
-          <a href="https://www.linkedin.com/in/jawwadfida/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
-          <a href="https://github.com/Jawwad-Fida" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
-          <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&authuser=1&hl=en&user=lPrFLysAAAAJ" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap"></i></a>
+          <a
+            href="https://www.linkedin.com/in/jawwadfida/"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><i class="bi bi-linkedin"></i
+          ></a>
+          <a
+            href="https://github.com/Jawwad-Fida"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><i class="bi bi-github"></i
+          ></a>
+          <a
+            href="https://scholar.google.com/citations?view_op=list_works&hl=en&authuser=1&hl=en&user=lPrFLysAAAAJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><i class="fa-solid fa-graduation-cap"></i
+          ></a>
         </div>
         <div class="copyright text-center">
           <p>
